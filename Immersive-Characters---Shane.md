@@ -1,3 +1,4 @@
+![](https://64.media.tumblr.com/a444c85811479feee204284e5e28610d/tumblr_phuc1c0T7q1x9us8jo1_1280.pnj)
 # Download
 ### **Immersive Characters - Shane** is exclusively available on [ModDrop.](https://www.moddrop.com/stardew-valley/mods/487802-immersive-characters-shane)
 
