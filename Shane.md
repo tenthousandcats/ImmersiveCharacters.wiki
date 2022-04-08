@@ -1,3 +1,7 @@
+# Download
+### **Immersive Characters - Shane** is exclusively available on [ModDrop.](https://www.moddrop.com/stardew-valley/mods/487802-immersive-characters-shane)
+
+([Portuguese Translation](https://www.nexusmods.com/stardewvalley/mods/4535)) | ([Mandarin/Simplified Chinese Translation](https://www.nexusmods.com/stardewvalley/mods/5784)) | ([Russian Translation](https://www.nexusmods.com/stardewvalley/mods/5800)) | ([Spanish Translation](https://www.nexusmods.com/stardewvalley/mods/6111))
 # Features
 Here's what you can get with this mod:
 
@@ -38,7 +42,7 @@ And a few little surprises here and there!
 Shane has 34 used lines in the vanilla game (as of 1.3.0). I kept most of those and wrote 340 more! Here are their special features:
 
 * **You’ll see each line of dialogue once a month at most.** There are also a bunch of lines that you’ll only see once a year because they’re set to play at specific heart levels, seasons, days of the month, and story conditions. This will make things more interesting and less repetitive!
-* **Custom strings.** He now has his own unique comments when you dig through the trash, etc. etc. Some of these lines will only play if you have aedenthorn’s ﻿﻿[https://www.nexusmods.com/stardewvalley/mods/6358](Custom Fixed Dialogue) installed, so I definitely recommend installing it to get the full experience.
+* **Custom strings.** He now has his own unique comments when you dig through the trash, etc. etc. Some of these lines will only play if you have aedenthorn’s ﻿﻿[Custom Fixed Dialogue](https://www.nexusmods.com/stardewvalley/mods/6358) installed, so I definitely recommend installing it to get the full experience.
 * **Questions.** Shane originally has no questions in his dialogue, so I added at least one question for each even-numbered heart level.
 
 ![Shane asks "So what have you been doing lately?" There are three options to respond with.](https://64.media.tumblr.com/58853a1baa6b852f1cfd7da5e4925c9d/tumblr_inline_phuby79n3l1r14a4j_500.png)
@@ -83,7 +87,7 @@ Have Shane at at least 14 hearts. Go to the forest between 8 pm and 9 pm on a su
 </details>
 
 ## Marriage Dialogue
-When you marry him, Shane sort of loses all the progress he makes in his recovery. He goes back to really unhealthy habits and has no self-awareness whatsoever. I made it so that while he still struggles with depression, he knows how to cope and does his best to do so. I also edited the generic hardcoded spouse dialogue that all the characters share so that the lines are more in-character for him. **Some of these lines will only play if you have aedenthorn’s [https://www.nexusmods.com/stardewvalley/mods/6358](Custom Fixed Dialogue)﻿ installed. If you have Multiple Spouses, you’ll also need to install CFD.**
+When you marry him, Shane sort of loses all the progress he makes in his recovery. He goes back to really unhealthy habits and has no self-awareness whatsoever. I made it so that while he still struggles with depression, he knows how to cope and does his best to do so. I also edited the generic hardcoded spouse dialogue that all the characters share so that the lines are more in-character for him. **Some of these lines will only play if you have aedenthorn’s [Custom Fixed Dialogue](https://www.nexusmods.com/stardewvalley/mods/6358) installed. If you have Multiple Spouses, you’ll also need to install CFD.**
 
 ## Gift Tastes
 It’s jarring when he’s at 0 hearts and you give him a loved gift. He’ll be all excited and then immediately tell you to scram. This part of the mod fixes that by changing the way he reacts to gifts depending on his heart level. If you have PurrplingCat’s [Custom Gift Dialogue](https://www.nexusmods.com/stardewvalley/mods/7304) installed, you’ll also get some item-specific gift responses!
@@ -107,6 +111,41 @@ In the vanilla game, Shane talks about making lifestyle changes and seeing a the
 
 ![](https://64.media.tumblr.com/47e9c4b1fea7281dce9d219b1cf83515/tumblr_inline_phubrsKyp51r14a4j_500.png)
 * He gets an annual medical exam from Harvey. Shane gets his act together and schedules a yearly check-up. This way, it won’t take a life-threatening case of alcohol poisoning him to see a doctor.
+* He takes over manning the ranch counter when Marnie’s out on Mondays and Tuesdays. **Full functionality requires Cherry's [Shop Tile Framework](https://www.moddrop.com/stardew-valley/mods/716384).** He can’t sell shears or milk pails, but he does sell incubators.
 * He goes to weekly therapy sessions in Zuzu City. You’ll see him actually put in the work to recover from his depression and alcohol addiction.
 
 He’ll still go to the saloon most nights to hang out with Emily and Gus, but just imagine that he’s drinking sparkling water like he said he does. :)
+
+# Configuration
+You can choose which features you want to use. Run the game once with this mod installed, then go to this mod’s folder and open config.json in any text editor (like Notepad). Set values to `"true"` to enable, `"false"` to disable.
+
+* `NoProfanity` Gives you the clean version of the mod without swearing. Defaults to `"true"`. Set it to `"false"` if you want to let Shane swear (which is what I recommend).
+* `GenderNeutrality` When enabled, characters in the mod will use they/them to refer to you. Defaults to `"true"`. Jas will call you “Nini” instead of “Aunt” or “Uncle.”
+* `EventChanges` Adds new heart events and modifies existing ones.
+* `GiftTastes` Changes his reactions to gifts depending on his heart level. This will also make alcoholic drinks hated after seeing the six-heart events.
+* `ScheduleChanges` Changes his schedule depending on his heart level. Turn this off for compatibility with Shane’s New Job and/or SVE.
+* `DailyDialogue` Adds 350+ lines of dialogue! Setting this to false will allow you to use other dialogue mods instead.
+* `MarriageDialogue` Changes Shane’s marriage dialogue. Setting this to false will allow you to use other marriage dialogue mods instead.
+* `AnniversarySeason` Set the season of your marriage anniversary. Accepted values: spring, summer, fall, winter. This won’t affect gameplay if you don’t marry Shane.
+* `AnniversaryDayOfMonth` Set the day of your marriage anniversary. Input a number from 1 to 28. This won’t affect gameplay if you don’t marry Shane.
+* `ShaneRanchJob` Toggles whether or not you want to use the Shop Tile Framework feature of this mod. If either `ScheduleChanges` or `EventChanges` is turned off, Shane won’t work at the Ranch even if this setting is set to "true".
+
+# Requirements and Compatibility
+## Framework Mods
+### Required Frameworks
+* **Content Patcher**
+### Optional Frameworks
+* **Shop Tile Framework** - lets Shane man the Animal Shop on Marnie's days off.
+* **Custom Fixed Dialogue** - enables changes to hardcoded spouse dialogue to better fit Shane.
+* **Custom Gift Dialogue** - enables item-specific reactions to gifts.
+
+## Mods with Built-In Compatibility
+The following mods will work with Immersive Characters - Shane out-of-the-box:
+* **[Platonic Partners and Friendships](https://www.nexusmods.com/stardewvalley/mods/8146)** by Amaranthacyan
+* **[Marnie is a Good Aunt](https://www.nexusmods.com/stardewvalley/mods/5033)** by Erin
+
+## Incompatible Mods
+Some mods will conflict with Immersive Characters - Shane. This section will include details on how to still use them together with this mod:
+* **Other Dialogue Mods**: If you wish to use other dialogue mods with Immersive Characters - Shane, set IC Shane's `DailyDialogue` and/or `MarriageDialogue` config setting to `"false"`, depending on which type of dialogue is affected by the other dialogue mod.
+* **Other Schedule Mods**: If you want to use **[Shane's New Job](https://www.nexusmods.com/stardewvalley/mods/2894)** by Ran or other mods that affect Shane's schedule, set IC Shane's `ScheduleChanges` config setting to `"false"`.
+* **Stardew Valley Expanded** by FlashShifter: To use IC Shane with SVE, set IC Shane's `ScheduleChanges` config setting to `"false"`. You won't be able to use the STF features of this mod with SVE due to SVE's map changes.
