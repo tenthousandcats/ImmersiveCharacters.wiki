@@ -63,7 +63,7 @@ Shane has 34 used lines in the vanilla game (as of 1.3.0). I kept most of those 
 > **A note on drinking:** Shane stops drinking after his 6-heart event. This might bother some people, but I thought about this a lot and spent a lot of time researching alcohol dependency and addiction, and I found that most recovering addicts need to avoid alcohol completely for the rest of their lives. I can’t interpret his spending 6 hours a day drinking as anything other than addiction, so I chose to write it that way. I did my best to depict this accurately and respectfully by showing that it isn’t easy for him to quit and that he goes to therapy regularly to support his sober lifestyle. While he does stop drinking, you can definitely see him struggle with it.
 
 ## Marriage Events
-The vanilla game only has one event for Shane after marriage. This mod adds three more of them!
+The vanilla game only has one event for Shane after marriage. A lot of people also told me that they didn't like the **vanilla 14-heart event, so this mod removes it**. It also adds three more of them!
 
 * **Checking In.** ﻿Shane and the farmer have a serious conversation before they end the day.
 <details>
